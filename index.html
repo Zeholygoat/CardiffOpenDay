@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardiff University Open Day</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Cardiff University Open Day</h1>
+    <input type="text" id="search" placeholder="Search sessions or schools..." />
+    <select id="sort">
+      <option value="start_time">Sort by Start Time</option>
+      <option value="title">Sort by Title</option>
+      <option value="school">Sort by School</option>
+      <option value="duration">Sort by Duration</option>
+    </select>
+    <button id="themeToggle">Toggle Dark Mode</button>
+    <div id="clock"></div>
+  </header>
+  <main id="content"></main>
+  <div id="myScheduleModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>My Schedule</h2>
+      <div id="myScheduleContent"></div>
+    </div>
+  </div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
